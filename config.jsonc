@@ -1,7 +1,7 @@
 {
   "layer": "top",
   "position": "top",
-  "font": "Iosevka Nerd Font 10",
+  "font": "monospace",
   "modules-left": ["hyprland/window"],
   "modules-center": ["hyprland/workspaces"],
   "modules-right": [
@@ -18,7 +18,7 @@
 },
 
    "network": {
-   "format-wifi":"WIFI {signalStrength}% |",
+   "format-wifi":"WIFI {signalStrength}%|",
    "format-ethernet":"Wired",
    "interface":"wlp3s0",
    "format-disconnected": "",
@@ -27,15 +27,15 @@
 },
 
   "pulseaudio": {
-    "format": "VOL {volume}% |",
-    "format-muted": "MUTED |",  
+    "format":"VOL {volume}%|",
+    "format-muted":"MUTED|",  
     "on-click": "pavucontrol"
 },
 
 
   "battery": {
-     "format": "BAT {capacity}% |",
-     "format-charging": "CHG {capacity}% |",
+     "format":"BAT {capacity}%|",
+     "format-charging":"CHG {capacity}%|",
 },
    
  "clock": {

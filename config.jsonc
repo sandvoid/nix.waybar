@@ -16,7 +16,8 @@
 
 "hyprland/workspaces": {
   "format":"{icon}",
- "on-click": "activate",
+  "all-outputs":true,
+  "on-click": "activate",
     "format": "{icon}",
     "format-icons": {
       "default": "1",

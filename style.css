@@ -1,19 +1,17 @@
-/* =====================
-   Global
+                                                                                                                                                                                                                                                                                                                       .config/waybar/style.css                                                                                                                                                                                                                                                                                                                                   /* =====================
+  /* Global
    ===================== */
 * {
-  font-size: 11px;
+  font-size: 10px;
   border: none;
   padding:0 2px;
-  font-family: "FiraCode Nerd Font";
-  min-height: 0;
+  font-family: "DejaVu Sans";   
+  min-height:0;
 }
-
 
 window#waybar {
   background: rgba(0, 0, 0, 0.0);
-  font-size: 11px;
-}
+  }
 
 /* =====================
    Workspaces
@@ -21,22 +19,18 @@ window#waybar {
 
 #workspaces {
   background: rgba(0, 0, 0, 0.0);
-  font-size: 11px;
 }
 
-#workspaces button {
-  border-radius: 3px;
+ #workspaces button {
   background: rgba(0, 0, 0, 0.0);
-  color: #cdd6f4;
-  transition: all 0.5s ease;
+  box-shadow: none;
+    text-shadow: none;
+    border: none;
+    color: #22c219;
 }
 
 #workspaces button.active {
-  color: #22c219;
-}
-
-#workspaces button:hover {
-  opacity: 0.9;
+  color: #e9ed09;
 }
 
 /* =====================
@@ -44,7 +38,6 @@ window#waybar {
    ===================== */
 #window {
   color: #0ddb29;
-  font-size: 11px;
 }
 
 /* =====================
@@ -54,11 +47,15 @@ window#waybar {
 #pulseaudio,
 #battery,
 #tray,
-#clock {
+#clock,
+#memory,
+#temperature,
+#cpu
+{
+font-size: 9px;
 }
 
 #clock {
-  font-size: 11px;
   color: #0ce305;
 }
 
@@ -68,19 +65,34 @@ window#waybar {
 #battery:hover,
 #custom-lock:hover,
 #custom-sleep:hover {
-  background: rgba(255, 255, 255, 0.18);
+   background: rgba(0, 0, 0, 0.0);
 }
 
 /* =====================
    Network
    ===================== */
 #network{
-font-size: 11px;
 color: #0ddb29;
 }
 
 #network.disconnected {
   color: transparent;
+}
+
+#memory{
+color: #0ce305;
+}
+
+#cpu{
+color: #0ce305;
+}
+
+#temperature{
+color: #0ce305;
+}
+
+#temperature.critical {
+color: #ed1f07;
 }
 
 /* =====================
@@ -89,17 +101,14 @@ color: #0ddb29;
 
 #pulseaudio {
   color: #0ddb29;
-  font-size: 11px;
 }
 
 #pulseaudio.muted {
   color: #ed1f07;
-  font-size: 11px;
 }
 
 #battery {
     background-color: transparent;
-    font-size: 11px;
 }
 
 #battery.charging {
@@ -118,7 +127,7 @@ color: #0ddb29;
    System tray
    ===================== */
 #tray {
-  
+
 }
 
 #tray > .passive {
@@ -128,4 +137,3 @@ color: #0ddb29;
 #tray > .needs-attention {
   background: #f38ba8;
 }
-

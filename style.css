@@ -30,6 +30,10 @@ window#waybar {
     color: #22c219;
 }
 
+#custom-layout{
+   color: #ca3cfa;
+  }
+
 #workspaces button.active {
   color: #e9ed09;
 }

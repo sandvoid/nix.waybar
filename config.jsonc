@@ -43,7 +43,7 @@
 },
 
 "custom/layout": {
-    "exec": "hyprctl getoption general:layout | grep -oE 'dwindle|master' | head -n1 | sed 's/dwindle/[T]/; s/master/[S]/'",
+    "exec": "hyprctl getoption general:layout | grep -oE 'dwindle|master|scrolling' | head -n1 | sed 's/dwindle/[T]/; s/master/[S]/; s/scrolling/[C]/'",
     "interval": 1,
     "format": "{}",
     "tooltip": false

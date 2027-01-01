@@ -2,6 +2,7 @@
   "layer": "top",
   "modules-left": [
     "hyprland/workspaces",
+    "custom/layout",
     "hyprland/window"],
   "modules-right": [
     "cpu",
@@ -39,6 +40,13 @@
    },
 
    "disable-scroll": true
+},
+
+"custom/layout": {
+    "exec": "hyprctl getoption general:layout | grep -oE 'dwindle|master' | head -n1 | sed 's/dwindle/[T]/; s/master/[S]/'",
+    "interval": 1,
+    "format": "{}",
+    "tooltip": false
 },
 
   "cpu": {
